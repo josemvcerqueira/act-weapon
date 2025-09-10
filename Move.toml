@@ -1,0 +1,11 @@
+[package]
+name = "act_weapon"
+edition = "2024.beta" 
+license = "Apache-2.0"           
+authors = ["Jose Cerqueira (jose@interestprotocol.com)"]   
+
+[dependencies]
+
+[addresses]
+
+act_weapon = "0x0"
